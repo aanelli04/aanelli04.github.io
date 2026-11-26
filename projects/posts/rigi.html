@@ -43,22 +43,128 @@
         </p>
       </div>
       <article class="article-body">
+        <figure class="figure wide">
+          <img
+            src="../../assets/img/mpi/portrait.jpg"
+            width="1024"
+            height="768"
+            alt="Alberto Anelli in front of the Max Planck Society emblem at the institute in Stuttgart"
+          />
+          <figcaption>Max Planck Institute for Intelligent Systems, Stuttgart.</figcaption>
+        </figure>
         <p>
-          In the Medical Systems group, I worked on coils for robotically assisted, on-demand
-          hyperthermia for tissue ablation, and on a hydraulically actuated soft catheter for
-          interventional procedures under MRI guidance.
+          In the Medical Systems group, I worked on two projects: coils for robotically assisted,
+          on-demand hyperthermia for tissue ablation, and a hydraulically actuated soft catheter for
+          interventional procedures under MRI guidance. Both projects led to prototypes, which I
+          presented in my final internship talk.
         </p>
+
+        <h2>RF coils for on-demand hyperthermia</h2>
+        <p>
+          MRI coils are antennas tuned to the Larmor frequency of hydrogen — about 300 MHz in a 7 T
+          scanner. Radio-frequency energy at higher frequencies, around 600–700 MHz, can instead be
+          used to heat tissue locally. A coil for this purpose has to balance field homogeneity,
+          reflection, safety and possible interference with imaging.
+        </p>
+        <p>
+          I built and tested birdcage coils, whose distributed LC resonance produces a homogeneous
+          field, then moved to high-pass and one-end-ring high-pass designs. I simulated the
+          electric and magnetic fields in COMSOL, built the final prototypes, and tuned and compared
+          them on the bench with a network analyser.
+        </p>
+        <div class="figure-pair even">
+          <figure class="figure">
+            <img
+              src="../../assets/img/mpi/birdcage-coil-build.jpg"
+              width="825"
+              height="1100"
+              loading="lazy"
+              alt="A birdcage coil former with copper legs during assembly on a cutting mat"
+            />
+            <figcaption>Assembling a birdcage coil.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img
+              src="../../assets/img/mpi/coil-prototype.jpg"
+              width="825"
+              height="1100"
+              loading="lazy"
+              alt="A finished coil prototype wound with copper tape, on the bench in front of a network analyser"
+            />
+            <figcaption>One of the final coil prototypes.</figcaption>
+          </figure>
+        </div>
+        <div class="figure-pair even">
+          <figure class="figure">
+            <img
+              src="../../assets/img/mpi/comsol-field.jpg"
+              width="720"
+              height="720"
+              loading="lazy"
+              alt="COMSOL simulation showing the field distribution across a coil cross-section"
+            />
+            <figcaption>COMSOL simulation of the field in a coil cross-section.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img
+              src="../../assets/img/mpi/network-analyzer.jpg"
+              width="825"
+              height="1100"
+              loading="lazy"
+              alt="Network analyser screen with a Smith chart during coil tuning"
+            />
+            <figcaption>Tuning and matching on the network analyser.</figcaption>
+          </figure>
+        </div>
+
+        <h2>A hydraulically actuated soft catheter for MRI</h2>
+        <p>
+          Traditional catheters offer limited manoeuvrability, and their metal components make them
+          unsafe in the MRI scanner. The proposed solution is a soft, metal-free catheter actuated
+          hydraulically and filled with a nanodiamond solution, to make it flexible, MRI-compatible
+          and trackable.
+        </p>
+        <p>
+          I built the actuation hardware — motor-driven syringes controlled by a microcontroller —
+          and the control software, with three modes: direct motor control with two joysticks,
+          volume control of each actuation line, and position control, in which a single joystick
+          sets a target point that is mapped to the line volumes.
+        </p>
+        <div class="figure-pair even">
+          <figure class="figure">
+            <img
+              src="../../assets/img/mpi/soft-catheter.jpg"
+              width="619"
+              height="1100"
+              loading="lazy"
+              alt="Soft catheter prototype with its hydraulic lines taped to the bench"
+            />
+            <figcaption>Soft catheter prototype and its actuation lines.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img
+              src="../../assets/img/mpi/catheter-control-hardware.jpg"
+              width="619"
+              height="1100"
+              loading="lazy"
+              alt="Actuation hardware with motors, wiring and a microcontroller board"
+            />
+            <figcaption>Actuation and control hardware.</figcaption>
+          </figure>
+        </div>
+        <p>
+          Next steps identified at the end of the internship included optimising the catheter
+          design, integrating RF-heating materials, safety and performance testing, and software for
+          precise 3D control and navigation — towards targeted therapy and minimally invasive
+          procedures under real-time MRI guidance.
+        </p>
+
         <h2>Research context</h2>
         <p>
-          The projects explored how robotic systems and carefully designed devices can support
-          targeted treatment and image-guided procedures. Working across actuation, device design
-          and medical constraints made the internship a valuable introduction to research at the
-          boundary of robotics and healthcare.
-        </p>
-        <p>
-          The experience also helped shape the questions I continue to pursue in bionics
-          engineering: how to build compact, controllable systems that can operate safely in complex
-          clinical environments.
+          Working across actuation, device design and imaging constraints made the internship a
+          valuable introduction to research at the boundary of robotics and healthcare. It also
+          shaped the questions I continue to pursue: how to build compact, controllable systems that
+          can operate safely in complex clinical environments.
         </p>
         <div class="article-links">
           <p class="eyebrow">Further reading</p>
