@@ -1678,3 +1678,7 @@ h2 em {
     border-bottom-color: #e1e8ee;
   }
 }
+
+.project-photos {
+  margin: 40px 0 0;
+}
