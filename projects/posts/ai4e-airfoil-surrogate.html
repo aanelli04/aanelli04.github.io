@@ -9,6 +9,27 @@
       content="A course project for AI4E: two MLPs predicting lift and drag coefficients of wind-turbine airfoils, plus a 2D U-Net predicting RANS flow fields."
     />
     <link rel="stylesheet" href="../../assets/css/style.css" />
+    <style>
+      /* Wide figure: breaks out of the text column on larger screens */
+      .figure-wide {
+        width: min(125%, 1100px, 94vw);
+        max-width: none;
+        margin-left: 50%;
+        transform: translateX(-50%);
+      }
+      .figure-wide img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      @media (max-width: 700px) {
+        .figure-wide {
+          width: 100%;
+          margin-left: 0;
+          transform: none;
+        }
+      }
+    </style>
     <script defer src="../../assets/js/main.js"></script>
     <script
       data-goatcounter="https://aanelli04.goatcounter.com/count"
@@ -82,11 +103,10 @@
           </figcaption>
         </figure>
         <h2>Optional part: a U-Net for the flow field</h2>
-        <figure>
+        <figure class="figure-wide">
           <img
             src="../../assets/ai4e-unet-architecture.svg"
             alt="Diagram of the 2D U-Net: 3 input channels (grid coordinates x, y and angle of attack) on an 88 by 228 grid pass through an encoder with widths 8, 16, 32 and a 64-channel bottleneck, then a decoder with skip connections, producing the Ux, Uy and pressure fields"
-            style="width: 100%; height: auto; display: block"
           />
           <figcaption>
             The flow-field U-Net: encoder–decoder with widths 8/16/32/64 and skip connections,
