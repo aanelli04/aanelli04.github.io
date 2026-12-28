@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="2D U-Net: 3 input channels on an 88 by 228 grid, encoder widths 8, 16, 32, 64, decoder with skip connections, 3 output fields Ux, Uy, p">
+<rect width="920" height="470" fill="#101923"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#45c4d4"/></marker></defs>
+<text x="40" y="48" font-family="ui-monospace, monospace" font-size="13" font-weight="500" fill="#7fb9db" text-anchor="start" letter-spacing="2">2D U-NET · WIDTHS 8/16/32/64 · SKIP CONNECTIONS</text>
+<rect x="40" y="130" width="150" height="170" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
+<text x="115" y="175" font-family="'DM Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#edf4f8" text-anchor="middle">3 channels</text>
+<text x="115" y="203" font-family="'DM Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#bdcbd5" text-anchor="middle">x, y, α</text>
+<text x="115" y="240" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#bdcbd5" text-anchor="middle">88 × 228 grid</text>
+<text x="115" y="272" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">input</text>
+<rect x="730" y="130" width="150" height="170" rx="6" fill="#153650" stroke="#397bb3" stroke-width="1.5"/>
+<text x="805" y="175" font-family="'DM Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#edf4f8" text-anchor="middle">3 fields</text>
+<text x="805" y="203" font-family="'DM Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#79d5df" text-anchor="middle">Ux, Uy, p</text>
+<text x="805" y="240" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#bdcbd5" text-anchor="middle">88 × 228 grid</text>
+<text x="805" y="272" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">output</text>
+<rect x="201.0" y="110" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
+<text x="240" y="140" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">8</text>
+<text x="240" y="162" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
+<rect x="306.0" y="165" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
+<text x="345" y="195" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">16</text>
+<text x="345" y="217" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
+<rect x="411.0" y="220" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
+<text x="450" y="250" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">32</text>
+<text x="450" y="272" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
+<rect x="516.0" y="165" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
+<text x="555" y="195" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">16</text>
+<text x="555" y="217" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
+<rect x="621.0" y="110" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
+<text x="660" y="140" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">8</text>
+<text x="660" y="162" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
+<rect x="411.0" y="320" width="78" height="64" rx="6" fill="#153650" stroke="#45c4d4" stroke-width="1.5"/>
+<text x="450" y="350" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">64</text>
+<text x="450" y="372" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#79d5df" text-anchor="middle">ch</text>
+<text x="450" y="412" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">bottleneck</text>
+<line x1="192" y1="200" x2="196" y2="142" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="282" y1="150" x2="302" y2="182" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="387" y1="205" x2="407" y2="237" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="450" y1="286" x2="450" y2="316" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="492" y1="340" x2="520" y2="240" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="597" y1="182" x2="617" y2="150" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="702" y1="142" x2="726" y2="195" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M282,118 C 360,72 540,72 618,118" fill="none" stroke="#79d5df" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<path d="M387,173 C 465,127 435,127 513,173" fill="none" stroke="#79d5df" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="450" y="92" font-family="ui-monospace, monospace" font-size="13" font-weight="400" fill="#79d5df" text-anchor="middle" letter-spacing="2">skip connections</text>
+<text x="292" y="320" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">encoder</text>
+<text x="608" y="320" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">decoder</text>
+<text x="460" y="448" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#94a7b4" text-anchor="middle">Re = 4×10⁶ · structured O-grid · test on unseen geometries</text>
+</svg>
