@@ -1,47 +1,236 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="2D U-Net: 3 input channels on an 88 by 228 grid, encoder widths 8, 16, 32, 64, decoder with skip connections, 3 output fields Ux, Uy, p">
-<rect width="920" height="470" fill="#101923"/>
-<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#45c4d4"/></marker></defs>
-<text x="40" y="48" font-family="ui-monospace, monospace" font-size="13" font-weight="500" fill="#7fb9db" text-anchor="start" letter-spacing="2">2D U-NET · WIDTHS 8/16/32/64 · SKIP CONNECTIONS</text>
-<rect x="40" y="130" width="150" height="170" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
-<text x="115" y="175" font-family="'DM Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#edf4f8" text-anchor="middle">3 channels</text>
-<text x="115" y="203" font-family="'DM Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#bdcbd5" text-anchor="middle">x, y, α</text>
-<text x="115" y="240" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#bdcbd5" text-anchor="middle">88 × 228 grid</text>
-<text x="115" y="272" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">input</text>
-<rect x="730" y="130" width="150" height="170" rx="6" fill="#153650" stroke="#397bb3" stroke-width="1.5"/>
-<text x="805" y="175" font-family="'DM Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#edf4f8" text-anchor="middle">3 fields</text>
-<text x="805" y="203" font-family="'DM Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#79d5df" text-anchor="middle">Ux, Uy, p</text>
-<text x="805" y="240" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#bdcbd5" text-anchor="middle">88 × 228 grid</text>
-<text x="805" y="272" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">output</text>
-<rect x="201.0" y="110" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
-<text x="240" y="140" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">8</text>
-<text x="240" y="162" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
-<rect x="306.0" y="165" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
-<text x="345" y="195" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">16</text>
-<text x="345" y="217" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
-<rect x="411.0" y="220" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
-<text x="450" y="250" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">32</text>
-<text x="450" y="272" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
-<rect x="516.0" y="165" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
-<text x="555" y="195" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">16</text>
-<text x="555" y="217" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
-<rect x="621.0" y="110" width="78" height="64" rx="6" fill="#162432" stroke="#334657" stroke-width="1.5"/>
-<text x="660" y="140" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">8</text>
-<text x="660" y="162" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#94a7b4" text-anchor="middle">ch</text>
-<rect x="411.0" y="320" width="78" height="64" rx="6" fill="#153650" stroke="#45c4d4" stroke-width="1.5"/>
-<text x="450" y="350" font-family="'DM Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#edf4f8" text-anchor="middle">64</text>
-<text x="450" y="372" font-family="ui-monospace, monospace" font-size="11" font-weight="400" fill="#79d5df" text-anchor="middle">ch</text>
-<text x="450" y="412" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">bottleneck</text>
-<line x1="192" y1="200" x2="196" y2="142" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
-<line x1="282" y1="150" x2="302" y2="182" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
-<line x1="387" y1="205" x2="407" y2="237" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
-<line x1="450" y1="286" x2="450" y2="316" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
-<line x1="492" y1="340" x2="520" y2="240" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
-<line x1="597" y1="182" x2="617" y2="150" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
-<line x1="702" y1="142" x2="726" y2="195" stroke="#45c4d4" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M282,118 C 360,72 540,72 618,118" fill="none" stroke="#79d5df" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr)"/>
-<path d="M387,173 C 465,127 435,127 513,173" fill="none" stroke="#79d5df" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr)"/>
-<text x="450" y="92" font-family="ui-monospace, monospace" font-size="13" font-weight="400" fill="#79d5df" text-anchor="middle" letter-spacing="2">skip connections</text>
-<text x="292" y="320" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">encoder</text>
-<text x="608" y="320" font-family="ui-monospace, monospace" font-size="12" font-weight="400" fill="#94a7b4" text-anchor="middle" letter-spacing="2">decoder</text>
-<text x="460" y="448" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#94a7b4" text-anchor="middle">Re = 4×10⁶ · structured O-grid · test on unseen geometries</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 650" role="img" aria-label="2D U-Net architecture diagram">
+<rect width="1600" height="650" fill="#101923"/>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#45c4d4"/></marker>
+<marker id="arrS" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#79d5df"/></marker>
+<style>
+.title{font-family:ui-monospace,Menlo,monospace;font-size:16px;letter-spacing:3px;fill:#7fb9db}
+.sec{font-family:ui-monospace,Menlo,monospace;font-size:15px;letter-spacing:4px;fill:#94a7b4;text-anchor:middle}
+.stage{font-family:ui-monospace,Menlo,monospace;font-size:17px;font-weight:700;fill:#79d5df;text-anchor:middle}
+.ch{font-family:'DM Sans',Arial,sans-serif;font-size:16px;font-weight:700;fill:#edf4f8;text-anchor:middle}
+.res{font-family:ui-monospace,Menlo,monospace;font-size:14px;fill:#94a7b4;text-anchor:middle}
+.op{font-family:'DM Sans',Arial,sans-serif;font-size:13.5px;fill:#bdcbd5;text-anchor:middle}
+.skipL{font-family:ui-monospace,Menlo,monospace;font-size:13px;letter-spacing:1px;fill:#79d5df;text-anchor:middle}
+.note{font-family:'DM Sans',Arial,sans-serif;font-size:15px;fill:#94a7b4}
+.flow{stroke:#45c4d4;stroke-width:2.6;fill:none}
+.skip{stroke:#79d5df;stroke-width:2;stroke-dasharray:8 6;fill:none}
+</style></defs>
+<text class="title" x="36" y="42">2D U-NET · WIDTHS 8/16/32/64</text>
+<text class="sec" x="450" y="42">ENCODER</text><text class="sec" x="1150" y="42">DECODER</text>
+<path class="skip" d="M275,78 L275,68 L1325,68 L1325,78" marker-end="url(#arrS)"/>
+<path class="skip" d="M450,185 L450,175 L1150,175 L1150,185" marker-end="url(#arrS)"/>
+<path class="skip" d="M625,265 L625,255 L975,255 L975,265" marker-end="url(#arrS)"/>
+<text class="skipL" x="800" y="60">skip connection (copy &amp; concat)</text>
+<path class="flow" d="M134.5,260 L235.0,260" marker-end="url(#arr)"/>
+<text class="op" x="184.75" y="221.0" transform="rotate(0.0 184.75 260.0)">conv 3×3</text>
+<text class="op" x="184.75" y="238.0" transform="rotate(0.0 184.75 260.0)">+ ReLU ×2</text>
+<path class="flow" d="M315.0,260 L399.0,315" marker-end="url(#arr)"/>
+<text class="op" x="357.0" y="248.5" transform="rotate(33.2 357.0 287.5)">pool 2×2</text>
+<text class="op" x="357.0" y="265.5" transform="rotate(33.2 357.0 287.5)">conv 3×3 ×2</text>
+<path class="flow" d="M501.0,315 L563.0,365" marker-end="url(#arr)"/>
+<text class="op" x="532.0" y="301.0" transform="rotate(38.9 532.0 340.0)">pool 2×2</text>
+<text class="op" x="532.0" y="318.0" transform="rotate(38.9 532.0 340.0)">conv 3×3 ×2</text>
+<path class="flow" d="M687.0,365 L727.0,410" marker-end="url(#arr)"/>
+<text class="op" x="707.0" y="365.5" transform="rotate(48.4 707.0 387.5)">pool+conv</text>
+<path class="flow" d="M873.0,410 L913.0,365" marker-end="url(#arr)"/>
+<text class="op" x="893.0" y="365.5" transform="rotate(-48.4 893.0 387.5)">up+concat</text>
+<path class="flow" d="M1037.0,365 L1099.0,315" marker-end="url(#arr)"/>
+<text class="op" x="1068.0" y="301.0" transform="rotate(-38.9 1068.0 340.0)">up ×2</text>
+<text class="op" x="1068.0" y="318.0" transform="rotate(-38.9 1068.0 340.0)">concat+conv</text>
+<path class="flow" d="M1201.0,315 L1285.0,260" marker-end="url(#arr)"/>
+<text class="op" x="1243.0" y="248.5" transform="rotate(-33.2 1243.0 287.5)">up ×2</text>
+<text class="op" x="1243.0" y="265.5" transform="rotate(-33.2 1243.0 287.5)">concat+conv</text>
+<path class="flow" d="M1365.0,260 L1465.5,260" marker-end="url(#arr)"/>
+<text class="op" x="1415.25" y="238.0" transform="rotate(0.0 1415.25 260.0)">conv 1×1</text>
+<polygon points="97.5,120.0 109.5,108.0 124.5,108.0 112.5,120.0" fill="#1d3a4d" stroke="#7fb9db" stroke-width="1.4"/>
+<polygon points="112.5,120.0 124.5,108.0 124.5,388.0 112.5,400.0" fill="#12222f" stroke="#7fb9db" stroke-width="1.4"/>
+<rect x="97.5" y="120.0" width="15" height="280" fill="#1a3040" stroke="#7fb9db" stroke-width="1.4"/>
+<polygon points="86.5,120.0 98.5,108.0 113.5,108.0 101.5,120.0" fill="#1d3a4d" stroke="#7fb9db" stroke-width="1.4"/>
+<polygon points="101.5,120.0 113.5,108.0 113.5,388.0 101.5,400.0" fill="#12222f" stroke="#7fb9db" stroke-width="1.4"/>
+<rect x="86.5" y="120.0" width="15" height="280" fill="#1a3040" stroke="#7fb9db" stroke-width="1.4"/>
+<polygon points="75.5,120.0 87.5,108.0 102.5,108.0 90.5,120.0" fill="#1d3a4d" stroke="#7fb9db" stroke-width="1.4"/>
+<polygon points="90.5,120.0 102.5,108.0 102.5,388.0 90.5,400.0" fill="#12222f" stroke="#7fb9db" stroke-width="1.4"/>
+<rect x="75.5" y="120.0" width="15" height="280" fill="#1a3040" stroke="#7fb9db" stroke-width="1.4"/>
+<text class="stage" x="100" y="86.0">INPUT</text>
+<text class="ch" x="100" y="106.0">3 ch</text>
+<text class="ch" x="100" y="426.0" fill="#79d5df">x, y, α</text>
+<text class="res" x="100" y="448.0">88×228</text>
+<polygon points="278.0,120.0 290.0,108.0 305.0,108.0 293.0,120.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="293.0,120.0 305.0,108.0 305.0,388.0 293.0,400.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="278.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="267.0,120.0 279.0,108.0 294.0,108.0 282.0,120.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="282.0,120.0 294.0,108.0 294.0,388.0 282.0,400.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="267.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="256.0,120.0 268.0,108.0 283.0,108.0 271.0,120.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="271.0,120.0 283.0,108.0 283.0,388.0 271.0,400.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="256.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="245.0,120.0 257.0,108.0 272.0,108.0 260.0,120.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="260.0,120.0 272.0,108.0 272.0,388.0 260.0,400.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="245.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<text class="ch" x="275" y="106.0">8 ch</text>
+<text class="res" x="275" y="426.0">88×228</text>
+<text class="stage" x="275" y="450.0">e1</text>
+<polygon points="464.0,215.0 476.0,203.0 491.0,203.0 479.0,215.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="479.0,215.0 491.0,203.0 491.0,403.0 479.0,415.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="464.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="453.0,215.0 465.0,203.0 480.0,203.0 468.0,215.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="468.0,215.0 480.0,203.0 480.0,403.0 468.0,415.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="453.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="442.0,215.0 454.0,203.0 469.0,203.0 457.0,215.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="457.0,215.0 469.0,203.0 469.0,403.0 457.0,415.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="442.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="431.0,215.0 443.0,203.0 458.0,203.0 446.0,215.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="446.0,215.0 458.0,203.0 458.0,403.0 446.0,415.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="431.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="420.0,215.0 432.0,203.0 447.0,203.0 435.0,215.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="435.0,215.0 447.0,203.0 447.0,403.0 435.0,415.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="420.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="409.0,215.0 421.0,203.0 436.0,203.0 424.0,215.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="424.0,215.0 436.0,203.0 436.0,403.0 424.0,415.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="409.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<text class="ch" x="450" y="201.0">16 ch</text>
+<text class="res" x="450" y="441.0">44×114</text>
+<text class="stage" x="450" y="465.0">e2</text>
+<polygon points="650.0,295.0 662.0,283.0 677.0,283.0 665.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="665.0,295.0 677.0,283.0 677.0,423.0 665.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="650.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="639.0,295.0 651.0,283.0 666.0,283.0 654.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="654.0,295.0 666.0,283.0 666.0,423.0 654.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="639.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="628.0,295.0 640.0,283.0 655.0,283.0 643.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="643.0,295.0 655.0,283.0 655.0,423.0 643.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="628.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="617.0,295.0 629.0,283.0 644.0,283.0 632.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="632.0,295.0 644.0,283.0 644.0,423.0 632.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="617.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="606.0,295.0 618.0,283.0 633.0,283.0 621.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="621.0,295.0 633.0,283.0 633.0,423.0 621.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="606.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="595.0,295.0 607.0,283.0 622.0,283.0 610.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="610.0,295.0 622.0,283.0 622.0,423.0 610.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="595.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="584.0,295.0 596.0,283.0 611.0,283.0 599.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="599.0,295.0 611.0,283.0 611.0,423.0 599.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="584.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="573.0,295.0 585.0,283.0 600.0,283.0 588.0,295.0" fill="#1d3a4d" stroke="#3d5a73" stroke-width="1.4"/>
+<polygon points="588.0,295.0 600.0,283.0 600.0,423.0 588.0,435.0" fill="#12222f" stroke="#3d5a73" stroke-width="1.4"/>
+<rect x="573.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#3d5a73" stroke-width="1.4"/>
+<text class="ch" x="625" y="281.0">32 ch</text>
+<text class="res" x="625" y="461.0">22×57</text>
+<text class="stage" x="625" y="485.0">e3</text>
+<polygon points="836.0,362.5 848.0,350.5 863.0,350.5 851.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="851.0,362.5 863.0,350.5 863.0,445.5 851.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="836.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="825.0,362.5 837.0,350.5 852.0,350.5 840.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="840.0,362.5 852.0,350.5 852.0,445.5 840.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="825.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="814.0,362.5 826.0,350.5 841.0,350.5 829.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="829.0,362.5 841.0,350.5 841.0,445.5 829.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="814.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="803.0,362.5 815.0,350.5 830.0,350.5 818.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="818.0,362.5 830.0,350.5 830.0,445.5 818.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="803.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="792.0,362.5 804.0,350.5 819.0,350.5 807.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="807.0,362.5 819.0,350.5 819.0,445.5 807.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="792.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="781.0,362.5 793.0,350.5 808.0,350.5 796.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="796.0,362.5 808.0,350.5 808.0,445.5 796.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="781.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="770.0,362.5 782.0,350.5 797.0,350.5 785.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="785.0,362.5 797.0,350.5 797.0,445.5 785.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="770.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="759.0,362.5 771.0,350.5 786.0,350.5 774.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="774.0,362.5 786.0,350.5 786.0,445.5 774.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="759.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="748.0,362.5 760.0,350.5 775.0,350.5 763.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="763.0,362.5 775.0,350.5 775.0,445.5 763.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="748.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="737.0,362.5 749.0,350.5 764.0,350.5 752.0,362.5" fill="#1d3a4d" stroke="#45c4d4" stroke-width="1.4"/>
+<polygon points="752.0,362.5 764.0,350.5 764.0,445.5 752.0,457.5" fill="#12222f" stroke="#45c4d4" stroke-width="1.4"/>
+<rect x="737.0" y="362.5" width="15" height="95" fill="#1a3040" stroke="#45c4d4" stroke-width="1.4"/>
+<text class="stage" x="800" y="328.5">mid</text>
+<text class="ch" x="800" y="348.5">64 ch</text>
+<text class="res" x="800" y="483.5">11×28</text>
+<polygon points="1000.0,295.0 1012.0,283.0 1027.0,283.0 1015.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1015.0,295.0 1027.0,283.0 1027.0,423.0 1015.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1000.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="989.0,295.0 1001.0,283.0 1016.0,283.0 1004.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1004.0,295.0 1016.0,283.0 1016.0,423.0 1004.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="989.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="978.0,295.0 990.0,283.0 1005.0,283.0 993.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="993.0,295.0 1005.0,283.0 1005.0,423.0 993.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="978.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="967.0,295.0 979.0,283.0 994.0,283.0 982.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="982.0,295.0 994.0,283.0 994.0,423.0 982.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="967.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="956.0,295.0 968.0,283.0 983.0,283.0 971.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="971.0,295.0 983.0,283.0 983.0,423.0 971.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="956.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="945.0,295.0 957.0,283.0 972.0,283.0 960.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="960.0,295.0 972.0,283.0 972.0,423.0 960.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="945.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="934.0,295.0 946.0,283.0 961.0,283.0 949.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="949.0,295.0 961.0,283.0 961.0,423.0 949.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="934.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="923.0,295.0 935.0,283.0 950.0,283.0 938.0,295.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="938.0,295.0 950.0,283.0 950.0,423.0 938.0,435.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="923.0" y="295.0" width="15" height="140" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<text class="ch" x="975" y="281.0">32 ch</text>
+<text class="res" x="975" y="461.0">22×57</text>
+<text class="stage" x="975" y="485.0">d3</text>
+<polygon points="1164.0,215.0 1176.0,203.0 1191.0,203.0 1179.0,215.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1179.0,215.0 1191.0,203.0 1191.0,403.0 1179.0,415.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1164.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1153.0,215.0 1165.0,203.0 1180.0,203.0 1168.0,215.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1168.0,215.0 1180.0,203.0 1180.0,403.0 1168.0,415.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1153.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1142.0,215.0 1154.0,203.0 1169.0,203.0 1157.0,215.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1157.0,215.0 1169.0,203.0 1169.0,403.0 1157.0,415.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1142.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1131.0,215.0 1143.0,203.0 1158.0,203.0 1146.0,215.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1146.0,215.0 1158.0,203.0 1158.0,403.0 1146.0,415.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1131.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1120.0,215.0 1132.0,203.0 1147.0,203.0 1135.0,215.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1135.0,215.0 1147.0,203.0 1147.0,403.0 1135.0,415.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1120.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1109.0,215.0 1121.0,203.0 1136.0,203.0 1124.0,215.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1124.0,215.0 1136.0,203.0 1136.0,403.0 1124.0,415.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1109.0" y="215.0" width="15" height="200" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<text class="ch" x="1150" y="201.0">16 ch</text>
+<text class="res" x="1150" y="441.0">44×114</text>
+<text class="stage" x="1150" y="465.0">d2</text>
+<polygon points="1328.0,120.0 1340.0,108.0 1355.0,108.0 1343.0,120.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1343.0,120.0 1355.0,108.0 1355.0,388.0 1343.0,400.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1328.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1317.0,120.0 1329.0,108.0 1344.0,108.0 1332.0,120.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1332.0,120.0 1344.0,108.0 1344.0,388.0 1332.0,400.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1317.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1306.0,120.0 1318.0,108.0 1333.0,108.0 1321.0,120.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1321.0,120.0 1333.0,108.0 1333.0,388.0 1321.0,400.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1306.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1295.0,120.0 1307.0,108.0 1322.0,108.0 1310.0,120.0" fill="#1d3a4d" stroke="#2e7f8f" stroke-width="1.4"/>
+<polygon points="1310.0,120.0 1322.0,108.0 1322.0,388.0 1310.0,400.0" fill="#12222f" stroke="#2e7f8f" stroke-width="1.4"/>
+<rect x="1295.0" y="120.0" width="15" height="280" fill="#1a3040" stroke="#2e7f8f" stroke-width="1.4"/>
+<text class="ch" x="1325" y="106.0">8 ch</text>
+<text class="res" x="1325" y="426.0">88×228</text>
+<text class="stage" x="1325" y="450.0">d1</text>
+<polygon points="1497.5,120.0 1509.5,108.0 1524.5,108.0 1512.5,120.0" fill="#1d3a4d" stroke="#397bb3" stroke-width="1.4"/>
+<polygon points="1512.5,120.0 1524.5,108.0 1524.5,388.0 1512.5,400.0" fill="#12222f" stroke="#397bb3" stroke-width="1.4"/>
+<rect x="1497.5" y="120.0" width="15" height="280" fill="#1a3040" stroke="#397bb3" stroke-width="1.4"/>
+<polygon points="1486.5,120.0 1498.5,108.0 1513.5,108.0 1501.5,120.0" fill="#1d3a4d" stroke="#397bb3" stroke-width="1.4"/>
+<polygon points="1501.5,120.0 1513.5,108.0 1513.5,388.0 1501.5,400.0" fill="#12222f" stroke="#397bb3" stroke-width="1.4"/>
+<rect x="1486.5" y="120.0" width="15" height="280" fill="#1a3040" stroke="#397bb3" stroke-width="1.4"/>
+<polygon points="1475.5,120.0 1487.5,108.0 1502.5,108.0 1490.5,120.0" fill="#1d3a4d" stroke="#397bb3" stroke-width="1.4"/>
+<polygon points="1490.5,120.0 1502.5,108.0 1502.5,388.0 1490.5,400.0" fill="#12222f" stroke="#397bb3" stroke-width="1.4"/>
+<rect x="1475.5" y="120.0" width="15" height="280" fill="#1a3040" stroke="#397bb3" stroke-width="1.4"/>
+<text class="stage" x="1500" y="86.0">OUTPUT</text>
+<text class="ch" x="1500" y="106.0">3 ch</text>
+<text class="ch" x="1500" y="426.0" fill="#79d5df">Ux, Uy, p</text>
+<text class="res" x="1500" y="448.0">88×228</text>
+<text class="sec" x="800" y="508">BOTTLENECK</text>
+<line x1="36" y1="596" x2="88" y2="566" stroke="#45c4d4" stroke-width="2.6" marker-end="url(#arr)"/>
+<text class="note" x="100" y="602">data flow</text>
+<line x1="220" y1="596" x2="272" y2="566" stroke="#79d5df" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrS)"/>
+<text class="note" x="284" y="602">skip connection</text>
+<text class="note" x="1564" y="602" text-anchor="end">slab height = spatial resolution · stack depth = channels · Re = 4×10⁶</text>
 </svg>
