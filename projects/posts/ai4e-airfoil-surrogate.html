@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI4E: a neural surrogate for wind-turbine airfoils — Alberto Anelli</title>
+    <meta
+      name="description"
+      content="A course project for AI4E: two MLPs predicting lift and drag coefficients of wind-turbine airfoils, plus a 2D U-Net predicting RANS flow fields."
+    />
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+    <script defer src="../../assets/js/main.js"></script>
+    <script
+      data-goatcounter="https://aanelli04.goatcounter.com/count"
+      async
+      src="https://gc.zgo.at/count.js"
+    ></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../../index.html">Alberto Anelli<span>.</span></a
+      ><button class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        Menu
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../cv.html">CV</a
+        ><a href="../../publications.html">Publications & Awards</a
+        ><a class="active" aria-current="page" href="../../projects.html">Projects</a
+        ><a href="../../contacts.html">Contacts</a>
+      </nav>
+    </header>
+    <main class="wrap page detail">
+      <a class="back" href="../../projects.html">← All projects & notes</a>
+      <div class="intro">
+        <p class="eyebrow">Scientific AI · November 2026 · AI4E course project</p>
+        <h1>AI4E: a neural surrogate for wind-turbine airfoils</h1>
+        <p class="lead">
+          For the AI4E course I built a small aerodynamic surrogate: two separate neural networks
+          predict the lift and drag coefficients of wind-turbine airfoils from geometry and flow
+          conditions, and an optional 2D U-Net predicts full RANS flow fields.
+        </p>
+      </div>
+      <article class="article-body">
+        <p>
+          The assignment asked for an AI model able to predict the aerodynamic performance of an
+          airfoil of the kind used in wind turbines, with a dedicated network for each coefficient
+          and, optionally, a U-Net for the flow field. I used version 2 of the High-Reynolds Wind
+          Turbine Airfoil Database (Zenodo 17639964): 75 blended polars over 15 airfoils and five
+          flow conditions each, analysed in the −5° to 12° angle-of-attack range.
+        </p>
+        <h2>Two MLPs for CL and CD</h2>
+        <p>
+          Each coefficient gets its own MLP (67-128-64-1, ReLU). The split is by geometry — 9
+          airfoils for training, 3 for validation, 3 held out for testing — so the test measures
+          generalisation to unseen airfoil shapes, not interpolation within known ones. On the test
+          set, CL reaches MAE 0.306 and R² 0.57. CD is the honest failure of the project: MAE
+          0.0040 but R² −0.47, worse than a constant baseline. Drag varies over a much narrower
+          range and is harder to capture from this little data, so the report presents the model
+          as a teaching prototype, not a design tool.
+        </p>
+        <h2>Optional part: a U-Net for the flow field</h2>
+        <p>
+          For the optional flow-field task I trained a 2D U-Net (widths 8/16/32/64, skip
+          connections) on the PINNeAPPle Airfoil RANS Campaign: 436 simulations on a structured
+          88 × 228 O-grid at Re = 4×10⁶, keeping only converged cases and testing on unseen
+          geometries. Inputs are the grid coordinates and angle of attack; outputs are the Ux, Uy
+          and pressure fields. Pixel-wise test R² is 0.975 for Ux, 0.957 for Uy and 0.917 for
+          pressure — with the caveat that the global score is flattered by the large, almost
+          uniform outer region, while local errors concentrate in the wake.
+        </p>
+        <p>
+          Training is reproducible with seed 42, and the repository contains the training scripts,
+          metrics and test predictions. The contrast between the two halves is the main lesson I
+          take from the project: with scarce, expensive simulation data, how you split and score
+          the data matters as much as the architecture.
+        </p>
+        <div class="article-links">
+          <p class="eyebrow">Further reading</p>
+          <a href="https://github.com/aanelli04/AI4E-airfoil-surrogate"
+            >Project repository on GitHub ↗</a
+          ><a href="https://doi.org/10.5281/zenodo.17639964"
+            >High-Reynolds Wind Turbine Airfoil Database v2 (Zenodo) ↗</a
+          ><a href="https://doi.org/10.5281/zenodo.23343062"
+            >PINNeAPPle Airfoil RANS Campaign (Zenodo) ↗</a
+          >
+        </div>
+      </article>
+    </main>
+    <footer class="footer wrap">
+      <span>© <span data-year></span> Alberto Anelli</span
+      ><span>Research, engineering & robotics.</span>
+      <div>
+        <a href="../../index.html">Home ↗</a
+        ><a href="https://www.linkedin.com/in/alberto-anelli">LinkedIn ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>
