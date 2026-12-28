@@ -49,6 +49,17 @@
           flow conditions each, analysed in the −5° to 12° angle-of-attack range.
         </p>
         <h2>Two MLPs for CL and CD</h2>
+        <figure>
+          <img
+            src="../../assets/ai4e-mlp-architecture.svg"
+            alt="Diagram of the two independent MLPs: 67 input features describing airfoil geometry and flow conditions feed hidden layers of 128 and 64 ReLU units, with a separate single-output network for CL and one for CD"
+            style="width: 100%; height: auto; display: block"
+          />
+          <figcaption>
+            Architecture of the coefficient surrogate: two separate 67-128-64-1 MLPs with ReLU
+            activations, one for lift (CL) and one for drag (CD).
+          </figcaption>
+        </figure>
         <p>
           Each coefficient gets its own MLP (67-128-64-1, ReLU). The split is by geometry — 9
           airfoils for training, 3 for validation, 3 held out for testing — so the test measures
@@ -58,7 +69,30 @@
           range and is harder to capture from this little data, so the report presents the model
           as a teaching prototype, not a design tool.
         </p>
+        <figure>
+          <img
+            src="../../assets/ai4e-predictions.png"
+            alt="Scatter plots of predicted versus true values on the test set of 287 samples from 3 unseen airfoils: CL predictions follow the diagonal with MAE 0.306 and R² 0.57, while CD predictions flatten out well below the diagonal with MAE 0.004 and R² −0.47"
+            style="width: 100%; height: auto; display: block"
+          />
+          <figcaption>
+            Predicted vs. true coefficients on the held-out test airfoils. Lift is captured
+            reasonably; drag saturates and misses the high-CD tail — the visible signature of the
+            negative R².
+          </figcaption>
+        </figure>
         <h2>Optional part: a U-Net for the flow field</h2>
+        <figure>
+          <img
+            src="../../assets/ai4e-unet-architecture.svg"
+            alt="Diagram of the 2D U-Net: 3 input channels (grid coordinates x, y and angle of attack) on an 88 by 228 grid pass through an encoder with widths 8, 16, 32 and a 64-channel bottleneck, then a decoder with skip connections, producing the Ux, Uy and pressure fields"
+            style="width: 100%; height: auto; display: block"
+          />
+          <figcaption>
+            The flow-field U-Net: encoder–decoder with widths 8/16/32/64 and skip connections,
+            mapping grid coordinates and angle of attack to the Ux, Uy and pressure fields.
+          </figcaption>
+        </figure>
         <p>
           For the optional flow-field task I trained a 2D U-Net (widths 8/16/32/64, skip
           connections) on the PINNeAPPle Airfoil RANS Campaign: 436 simulations on a structured
@@ -68,6 +102,17 @@
           pressure — with the caveat that the global score is flattered by the large, almost
           uniform outer region, while local errors concentrate in the wake.
         </p>
+        <figure>
+          <img
+            src="../../assets/ai4e-unet-r2.png"
+            alt="Bar chart of pixel-wise test R² for the U-Net output channels: Ux 0.975, Uy 0.957 and pressure 0.917"
+            style="width: 100%; height: auto; display: block"
+          />
+          <figcaption>
+            Pixel-wise test R² by output channel. Pressure is the hardest field to predict, and
+            all three scores benefit from the large, nearly uniform outer region.
+          </figcaption>
+        </figure>
         <p>
           Training is reproducible with seed 42, and the repository contains the training scripts,
           metrics and test predictions. The contrast between the two halves is the main lesson I
