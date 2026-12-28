@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap");
 
 /* ==========================================================================
    Design tokens — dark research-lab palette
@@ -18,9 +19,9 @@
   --ink: #edf4f8; /* headings */
   --text: #bdcbd5; /* body copy */
   --muted: #a8b8c6; /* secondary copy */
-  --subtle: #b3c3cf; /* footer, fine print */
+  --subtle: #94a7b4; /* footer, fine print */
   --label: #84adc6; /* dates, mono labels */
-  --eyebrow: #9fd0ee;
+  --eyebrow: #7fb9db;
 
   /* Lines */
   --line: #334657;
@@ -35,7 +36,7 @@
   --pale: #dcecf5;
 
   /* Typography */
-  --serif: "DM Sans", Arial, sans-serif; /* headings: sans, no display serif */
+  --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --mono: "DM Mono", ui-monospace, monospace;
 
@@ -113,7 +114,7 @@ button {
 .num,
 .project-row small,
 .contact-card small {
-  font: 14px var(--mono);
+  font: 12px var(--mono);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--eyebrow);
@@ -288,8 +289,8 @@ button {
 .hero h1,
 .intro h1 {
   margin: 16px 0 23px;
-  font-size: clamp(38px, 4.6vw, 58px);
-  font-weight: 700;
+  font-size: clamp(46px, 6vw, 74px);
+  font-weight: 500;
   line-height: 1.04;
   letter-spacing: -0.055em;
 }
@@ -1680,22 +1681,4 @@ h2 em {
 
 .project-photos {
   margin: 40px 0 0;
-}
-
-/* Revamp: hero photo, affiliations strip, compact timeline */
-.hero-photo { margin: 0; }
-.hero-photo img {
-  width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
-  border: 1px solid var(--line-strong); border-radius: 6px; display: block;
-}
-.affiliations {
-  margin: 0 0 8px; padding: 18px 0; border-block: 1px solid var(--line);
-  font: 14px var(--mono); letter-spacing: 0.04em; color: var(--muted); text-align: center;
-}
-.timeline.compact article { padding-block: 14px; }
-.timeline.compact p { margin: 2px 0 0; }
-.journal-card h3 { margin: 0 0 8px; font-size: 22px; line-height: 1.25; }
-.project-row h3 { margin: 4px 0 6px; font-size: 20px; }
-@media (max-width: 860px) {
-  .hero-photo img { aspect-ratio: 16 / 10; }
 }
